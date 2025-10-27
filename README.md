@@ -1,0 +1,2 @@
+This is the Interface of the Simple counter app for react Exercise 1 day 3
+<img width="851" height="892" alt="Image" src="https://github.com/user-attachments/assets/211e7e86-7136-4f34-9e8e-ebe73319db6a" />
